@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benjamin Rosario Jr | Ford Sales Specialist | Nielsen Ford of Morristown</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ========== RESET & BASE ========== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Open Sans', Arial, sans-serif; color: #1a1a2e; background: #fff; line-height: 1.6; }
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+
+/* ========== COLOR PALETTE ========== */
+:root {
+  --ford-blue: #003478;
+  --ford-blue-dark: #00205b;
+  --ford-blue-light: #1a4d8f;
+  --ford-accent: #0068d6;
+  --ford-silver: #d4d9e1;
+  --ford-gold: #c5a04e;
+  --white: #ffffff;
+  --off-white: #f5f7fa;
+  --dark: #0d1117;
+  --text-gray: #4a5568;
+  --success: #10b981;
+  --gradient-hero: linear-gradient(135deg, #00205b 0%, #003478 40%, #0068d6 100%);
+}
+
+/* ========== UTILITY ========== */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.section-title { font-family: 'Montserrat', sans-serif; font-size: 2.2rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+.section-subtitle { font-size: 1.1rem; color: var(--text-gray); max-width: 640px; margin: 0 auto 48px; }
+.text-center { text-align: center; }
+.text-white { color: var(--white); }
+.text-blue { color: var(--ford-blue); }
+
+/* ========== BUTTONS ========== */
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 16px 36px; border-radius: 50px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1rem; text-transform: uppercase; letter-spacing: 1.5px; cursor: pointer; border: none; transition: all 0.3s ease; }
+.btn-primary { background: var(--white); color: var(--ford-blue); box-shadow: 0 4px 20px rgba(0,0,0,0.2); }
+.btn-primary:hover { background: var(--ford-gold); color: var(--ford-blue-dark); transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,0,0,0.3); }
+.btn-blue { background: var(--ford-blue); color: var(--white); box-shadow: 0 4px 20px rgba(0,52,120,0.3); }
+.btn-blue:hover { background: var(--ford-blue-dark); transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,52,120,0.4); }
+.btn-outline { background: transparent; color: var(--white); border: 2px solid var(--white); }
+.btn-outline:hover { background: var(--white); color: var(--ford-blue); }
+.btn-gold { background: var(--ford-gold); color: var(--ford-blue-dark); box-shadow: 0 4px 20px rgba(197,160,78,0.3); }
+.btn-gold:hover { background: #d4ad5a; transform: translateY(-2px); }
+.btn-sm { padding: 12px 28px; font-size: 0.85rem; }
+
+/* ========== TOP BAR ========== */
+.top-bar {
+  background: var(--dark);
+  color: var(--ford-silver);
+  font-size: 0.8rem;
+  padding: 8px 0;
+  letter-spacing: 0.5px;
+}
+.top-bar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.top-bar a { color: var(--ford-gold); font-weight: 600; }
+.top-bar a:hover { color: #d4ad5a; }
+
+/* ========== NAV ========== */
+.navbar {
+  background: var(--ford-blue);
+  padding: 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 70px;
+}
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.nav-logo {
+  width: 48px;
+  height: 48px;
+  background: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 1.2rem;
+  color: var(--ford-blue);
+}
+.nav-brand-text {
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+}
+.nav-brand-text .name { font-weight: 800; font-size: 1.1rem; letter-spacing: 0.5px; }
+.nav-brand-text .role { font-weight: 400; font-size: 0.75rem; opacity: 0.85; letter-spacing: 1px; text-transform: uppercase; }
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+}
+.nav-links a {
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+.nav-links a:hover { background: rgba(255,255,255,0.15); }
+.nav-cta {
+  background: var(--ford-gold) !important;
+  color: var(--ford-blue-dark) !important;
+  font-weight: 700 !important;
+  border-radius: 50px !important;
+  padding: 10px 22px !important;
+}
+.nav-cta:hover { background: #d4ad5a !important; }
+
+/* ========== HERO ========== */
+.hero {
+  background: var(--gradient-hero);
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(0,104,214,0.2) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -30%;
+  left: -10%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(197,160,78,0.1) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.hero .container {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  position: relative;
+  z-index: 2;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+.hero-content { flex: 1; }
+.hero-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  color: var(--ford-gold);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 8px 20px;
+  border-radius: 50px;
+  border: 1px solid rgba(197,160,78,0.3);
+  margin-bottom: 24px;
+}
+.hero h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 3.2rem;
+  font-weight: 900;
+  color: var(--white);
+  line-height: 1.1;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.hero h1 .accent { color: var(--ford-gold); }
+.hero-dealership {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--ford-silver);
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+.hero-text {
+  font-size: 1.15rem;
+  color: rgba(255,255,255,0.85);
+  max-width: 520px;
+  margin-bottom: 36px;
+  line-height: 1.7;
+}
+.hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+.hero-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+.hero-stat-number {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--ford-gold);
+}
+.hero-stat-label {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.7);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.hero-photo {
+  flex: 0 0 340px;
+  position: relative;
+}
+.hero-photo-frame {
+  width: 320px;
+  height: 400px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 4px solid rgba(255,255,255,0.2);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  background: linear-gradient(135deg, var(--ford-blue-light), var(--ford-blue-dark));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.photo-placeholder {
+  text-align: center;
+  color: rgba(255,255,255,0.6);
+  padding: 30px;
+}
+.photo-placeholder .icon { font-size: 64px; margin-bottom: 16px; }
+.photo-placeholder p { font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; }
+.hero-photo-badge {
+  position: absolute;
+  bottom: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--ford-gold);
+  color: var(--ford-blue-dark);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding: 10px 24px;
+  border-radius: 50px;
+  white-space: nowrap;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+/* ========== SPECIALS BANNER ========== */
+.specials-banner {
+  background: linear-gradient(90deg, #c5a04e 0%, #d4ad5a 50%, #c5a04e 100%);
+  padding: 16px 0;
+  overflow: hidden;
+}
+.specials-scroll {
+  display: flex;
+  gap: 48px;
+  animation: scroll 25s linear infinite;
+  white-space: nowrap;
+}
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.specials-scroll span {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 0.85rem;
+  color: var(--ford-blue-dark);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.specials-scroll span::before {
+  content: '★';
+  color: var(--ford-blue);
+}
+
+/* ========== APRIL SPECIALS ========== */
+.specials {
+  padding: 80px 0;
+  background: var(--off-white);
+}
+.specials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 24px;
+}
+.special-card {
+  background: var(--white);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative;
+}
+.special-card:hover { transform: translateY(-6px); box-shadow: 0 12px 40px rgba(0,0,0,0.12); }
+.special-card-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: #ef4444;
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 6px 14px;
+  border-radius: 50px;
+  z-index: 2;
+}
+.special-card-image {
+  height: 200px;
+  background: linear-gradient(135deg, var(--ford-blue), var(--ford-blue-light));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.special-card-image .vehicle-icon {
+  font-size: 72px;
+  filter: drop-shadow(0 4px 8px rgba(0,0,0,0.2));
+}
+.special-card-content { padding: 24px; }
+.special-card-content h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--ford-blue-dark);
+  margin-bottom: 4px;
+}
+.special-card-content .msrp {
+  font-size: 0.85rem;
+  color: var(--text-gray);
+  margin-bottom: 12px;
+}
+.special-deal {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.deal-tag {
+  background: rgba(0,52,120,0.08);
+  color: var(--ford-blue);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+.deal-tag.hot {
+  background: rgba(239,68,68,0.1);
+  color: #ef4444;
+}
+.special-card-content .expires {
+  font-size: 0.78rem;
+  color: #ef4444;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ========== WHY BUY FROM ME ========== */
+.why-section {
+  padding: 80px 0;
+  background: var(--white);
+}
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+  margin-bottom: 48px;
+}
+.why-card {
+  text-align: center;
+  padding: 40px 24px;
+  border-radius: 16px;
+  background: var(--off-white);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.why-card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,0.08); }
+.why-icon {
+  width: 72px;
+  height: 72px;
+  background: var(--gradient-hero);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 32px;
+}
+.why-card h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--ford-blue-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+.why-card p { font-size: 0.95rem; color: var(--text-gray); line-height: 1.6; }
+
+/* ========== CTA BANNER ========== */
+.cta-banner {
+  background: var(--gradient-hero);
+  padding: 64px 0;
+  position: relative;
+  overflow: hidden;
+}
+.cta-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.cta-banner .container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+.cta-text h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.4rem;
+  font-weight: 900;
+  color: var(--white);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.cta-text p { color: rgba(255,255,255,0.85); font-size: 1.1rem; }
+.cta-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+
+/* ========== FORD MODEL GALLERY ========== */
+.gallery {
+  padding: 80px 0;
+  background: var(--off-white);
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.gallery-card {
+  background: var(--white);
+  border-radius: 14px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.gallery-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+.gallery-card-img {
+  height: 140px;
+  background: linear-gradient(135deg, #e8eef5, #d4d9e1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 56px;
+  position: relative;
+}
+.gallery-card-img .type-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: var(--ford-blue);
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 3px 10px;
+  border-radius: 50px;
+}
+.gallery-card-info { padding: 16px; }
+.gallery-card-info h4 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--ford-blue-dark);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.gallery-card-info .price {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ford-accent);
+}
+.gallery-card-info .price span { font-size: 0.7rem; color: var(--text-gray); font-weight: 400; }
+
+/* ========== TRADE-IN / FINANCE SECTION ========== */
+.services-section {
+  padding: 80px 0;
+  background: var(--white);
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 32px;
+}
+.service-card {
+  border-radius: 16px;
+  padding: 48px 36px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.service-card.trade-in {
+  background: linear-gradient(135deg, var(--ford-blue), var(--ford-blue-light));
+  color: var(--white);
+}
+.service-card.finance {
+  background: linear-gradient(135deg, #0d1117, #1a1a2e);
+  color: var(--white);
+}
+.service-icon { font-size: 56px; margin-bottom: 20px; }
+.service-card h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.service-card p {
+  font-size: 1rem;
+  opacity: 0.9;
+  margin-bottom: 28px;
+  line-height: 1.7;
+}
+
+/* ========== TESTIMONIAL ========== */
+.testimonial {
+  padding: 64px 0;
+  background: var(--off-white);
+}
+.testimonial-card {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 40px;
+}
+.testimonial-stars { font-size: 28px; margin-bottom: 20px; color: var(--ford-gold); }
+.testimonial-quote {
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--ford-blue-dark);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+.testimonial-author {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: var(--text-gray);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+/* ========== CONTACT ========== */
+.contact {
+  padding: 80px 0;
+  background: var(--white);
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+  margin-top: 48px;
+}
+.contact-card {
+  text-align: center;
+  padding: 32px;
+  background: var(--off-white);
+  border-radius: 14px;
+}
+.contact-icon { font-size: 36px; margin-bottom: 16px; }
+.contact-card h4 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--ford-blue);
+  margin-bottom: 8px;
+}
+.contact-card p { color: var(--text-gray); font-size: 0.95rem; }
+.contact-card a { color: var(--ford-accent); font-weight: 600; }
+
+/* ========== FOOTER ========== */
+.footer {
+  background: var(--dark);
+  color: rgba(255,255,255,0.6);
+  padding: 48px 0 24px;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  margin-bottom: 24px;
+}
+.footer-brand .footer-name {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: var(--white);
+  margin-bottom: 4px;
+}
+.footer-brand .footer-role {
+  font-size: 0.85rem;
+  color: var(--ford-gold);
+  font-weight: 600;
+}
+.footer-links h5 {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--white);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+  margin-bottom: 12px;
+}
+.footer-links ul { list-style: none; }
+.footer-links li { margin-bottom: 8px; }
+.footer-links a { font-size: 0.9rem; transition: color 0.3s; }
+.footer-links a:hover { color: var(--ford-gold); }
+.footer-hours table { font-size: 0.85rem; border-collapse: collapse; }
+.footer-hours td { padding: 3px 12px 3px 0; }
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8rem;
+}
+.footer-ford-logo {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 1.5rem;
+  color: var(--ford-blue-light);
+  letter-spacing: 3px;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+  .hero .container { flex-direction: column; text-align: center; }
+  .hero h1 { font-size: 2.2rem; }
+  .hero-text { margin: 0 auto 36px; }
+  .hero-buttons { justify-content: center; }
+  .hero-stats { justify-content: center; }
+  .hero-photo { flex: none; }
+  .hero-photo-frame { width: 240px; height: 300px; margin: 0 auto; }
+  .nav-links { display: none; }
+  .cta-banner .container { text-align: center; justify-content: center; }
+  .cta-text { text-align: center; }
+  .cta-buttons { justify-content: center; }
+  .section-title { font-size: 1.8rem; }
+  .footer-top { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+
+<!-- ========== TOP BAR ========== -->
+<div class="top-bar">
+  <div class="container">
+    <span>📍 170 Ridgedale Avenue, Morristown, NJ 07960</span>
+    <span>📞 Call/Text: <a href="tel:9734493571">(973) 449-3571</a> &nbsp;|&nbsp; ⏰ Mon–Thu 9–8 &nbsp;|&nbsp; Fri 9–7 &nbsp;|&nbsp; Sat 9–6</span>
+  </div>
+</div>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-brand">
+      <div class="nav-logo">BR</div>
+      <div class="nav-brand-text">
+        <div class="name">Benjamin Rosario Jr</div>
+        <div class="role">Ford Sales Specialist</div>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#specials">Specials</a></li>
+      <li><a href="#inventory">Inventory</a></li>
+      <li><a href="#why-me">Why Me</a></li>
+      <li><a href="#trade">Trade-In</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="nav-cta">Schedule Test Drive</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ========== HERO SECTION ========== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">★ Your Trusted Ford Specialist</div>
+      <h1>Benjamin<br>Rosario <span class="accent">Jr</span></h1>
+      <div class="hero-dealership">Nielsen Ford of Morristown</div>
+      <p class="hero-text">
+        Your dedicated Ford Sales Specialist in Morristown, NJ. I make car buying easy,
+        transparent, and stress-free — whether you're looking for a rugged F-150, a
+        versatile Explorer, or an eco-friendly Mustang Mach-E. Let's find your perfect Ford.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">📅 Schedule a Test Drive</a>
+        <a href="#trade" class="btn btn-outline">💰 Value Your Trade</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-number">500+</div>
+          <div class="hero-stat-label">Happy Customers</div>
+        </div>
+        <div>
+          <div class="hero-stat-number">5★</div>
+          <div class="hero-stat-label">Google Rating</div>
+        </div>
+        <div>
+          <div class="hero-stat-number">24hr</div>
+          <div class="hero-stat-label">Response Time</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="hero-photo-frame">
+        <!--
+          ╔═══════════════════════════════════════╗
+          ║  REPLACE THIS WITH YOUR PHOTO         ║
+          ║                                       ║
+          ║  In Google Sites: Insert > Image      ║
+          ║  Or replace the placeholder below     ║
+          ║  with an <img> tag:                   ║
+          ║                                       ║
+          ║  <img src="your-photo.jpg"            ║
+          ║       alt="Benjamin Rosario Jr"       ║
+          ║       style="width:100%;height:100%;  ║
+          ║       object-fit:cover;">             ║
+          ╚═══════════════════════════════════════╝
+        -->
+        <div class="photo-placeholder">
+          <div class="icon">👤</div>
+          <p>Your Professional<br>Photo Here</p>
+        </div>
+      </div>
+      <div class="hero-photo-badge">Ford Certified Specialist</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SCROLLING SPECIALS BANNER ========== -->
+<div class="specials-banner">
+  <div class="specials-scroll">
+    <span>April Specials Now Live</span>
+    <span>Up to $10,000 Cash Back on F-150 Lightning</span>
+    <span>3.9% APR for 60 Months on Explorer</span>
+    <span>$3,000 Off 2026 Escape</span>
+    <span>Maverick — 2026 Truck of the Year</span>
+    <span>0% Down Lease Options Available</span>
+    <span>April Specials Now Live</span>
+    <span>Up to $10,000 Cash Back on F-150 Lightning</span>
+    <span>3.9% APR for 60 Months on Explorer</span>
+    <span>$3,000 Off 2026 Escape</span>
+    <span>Maverick — 2026 Truck of the Year</span>
+    <span>0% Down Lease Options Available</span>
+  </div>
+</div>
+
+<!-- ========== APRIL 2026 SPECIALS ========== -->
+<section id="specials" class="specials">
+  <div class="container">
+    <div class="text-center">
+      <h2 class="section-title text-blue">🔥 April 2026 Specials</h2>
+      <p class="section-subtitle">Exclusive deals available through April 30, 2026. Contact me to lock in these limited-time offers before they're gone.</p>
+    </div>
+    <div class="specials-grid">
+      <!-- Card 1: F-150 -->
+      <div class="special-card">
+        <div class="special-card-badge">Best Seller</div>
+        <div class="special-card-image">
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/f-150/2026/jellybeans/26_frd_f150_plt_scc5_4x4_stwh_dr78.png" alt="2026 Ford F-150" style="width:90%;max-height:180px;object-fit:contain;filter:drop-shadow(0 8px 16px rgba(0,0,0,0.3));">
+        </div>
+        <div class="special-card-content">
+          <h3>2026 Ford F-150</h3>
+          <div class="msrp">Starting at $39,330 MSRP</div>
+          <div class="special-deal">
+            <span class="deal-tag hot">Up to $5,000 Cash Back</span>
+            <span class="deal-tag">2.9% APR / 66 mo</span>
+          </div>
+          <div class="special-deal">
+            <span class="deal-tag">Lease from $517/mo</span>
+          </div>
+          <div class="expires">⏰ Offer expires April 30, 2026</div>
+        </div>
+      </div>
+      <!-- Card 2: Explorer -->
+      <div class="special-card">
+        <div class="special-card-badge">Hot Deal</div>
+        <div class="special-card-image" style="background: linear-gradient(135deg, #00205b, #003478);">
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/explorer/2026/jellybeans/26_frd_expl_st_4x4_stwh_dr78.png" alt="2026 Ford Explorer" style="width:90%;max-height:180px;object-fit:contain;filter:drop-shadow(0 8px 16px rgba(0,0,0,0.3));">
+        </div>
+        <div class="special-card-content">
+          <h3>2026 Ford Explorer</h3>
+          <div class="msrp">Starting at $38,465 MSRP</div>
+          <div class="special-deal">
+            <span class="deal-tag hot">$3,500 Cash Back</span>
+            <span class="deal-tag">3.9% APR / 60 mo</span>
+          </div>
+          <div class="special-deal">
+            <span class="deal-tag">Lease from $397/mo</span>
+          </div>
+          <div class="expires">⏰ Offer expires April 30, 2026</div>
+        </div>
+      </div>
+      <!-- Card 3: Escape -->
+      <div class="special-card">
+        <div class="special-card-badge">Value Pick</div>
+        <div class="special-card-image" style="background: linear-gradient(135deg, #0068d6, #003478);">
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/escape/2026/jellybeans/26_frd_esc_stlne_4x2_stwh_dr78.png" alt="2026 Ford Escape" style="width:90%;max-height:180px;object-fit:contain;filter:drop-shadow(0 8px 16px rgba(0,0,0,0.3));">
+        </div>
+        <div class="special-card-content">
+          <h3>2026 Ford Escape</h3>
+          <div class="msrp">Starting at $30,350 MSRP</div>
+          <div class="special-deal">
+            <span class="deal-tag hot">$3,000 Cash Back</span>
+            <span class="deal-tag">5.9% APR / 84 mo</span>
+          </div>
+          <div class="special-deal">
+            <span class="deal-tag">Lease from $337/mo</span>
+          </div>
+          <div class="expires">⏰ Offer expires April 30, 2026</div>
+        </div>
+      </div>
+      <!-- Card 4: F-150 Lightning -->
+      <div class="special-card">
+        <div class="special-card-badge">$10K Off!</div>
+        <div class="special-card-image" style="background: linear-gradient(135deg, #10b981, #003478);">
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/f-150-lightning/2025/jellybeans/25_frd_f150l_flt_scc5_4x4_stwh_dr78.png" alt="2025 F-150 Lightning" style="width:90%;max-height:180px;object-fit:contain;filter:drop-shadow(0 8px 16px rgba(0,0,0,0.3));">
+        </div>
+        <div class="special-card-content">
+          <h3>2025 F-150 Lightning</h3>
+          <div class="msrp">Starting at $54,780 MSRP</div>
+          <div class="special-deal">
+            <span class="deal-tag hot">$10,000 Cash Back</span>
+          </div>
+          <div class="special-deal">
+            <span class="deal-tag">Lease from $376/mo</span>
+          </div>
+          <div class="expires">⏰ Offer expires April 30, 2026</div>
+        </div>
+      </div>
+      <!-- Card 5: Maverick -->
+      <div class="special-card">
+        <div class="special-card-badge">Award Winner</div>
+        <div class="special-card-image" style="background: linear-gradient(135deg, #c5a04e, #003478);">
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/maverick/2026/jellybeans/26_frd_mav_lrt_4x4_stwh_dr78.png" alt="2026 Ford Maverick" style="width:90%;max-height:180px;object-fit:contain;filter:drop-shadow(0 8px 16px rgba(0,0,0,0.3));">
+        </div>
+        <div class="special-card-content">
+          <h3>2026 Ford Maverick</h3>
+          <div class="msrp">Starting at $28,145 MSRP</div>
+          <div class="special-deal">
+            <span class="deal-tag hot">2026 Truck of the Year</span>
+          </div>
+          <div class="special-deal">
+            <span class="deal-tag">Lease from $339/mo</span>
+          </div>
+          <div class="expires">⏰ Offer expires April 30, 2026</div>
+        </div>
+      </div>
+      <!-- Card 6: Bronco Sport -->
+      <div class="special-card">
+        <div class="special-card-badge">Adventure</div>
+        <div class="special-card-image" style="background: linear-gradient(135deg, #1a4d8f, #00205b);">
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/bronco-sport/2025/jellybeans/25_frd_brsp_ob_4x4_stwh_dr78.png" alt="2025 Ford Bronco Sport" style="width:90%;max-height:180px;object-fit:contain;filter:drop-shadow(0 8px 16px rgba(0,0,0,0.3));">
+        </div>
+        <div class="special-card-content">
+          <h3>2025 Bronco Sport</h3>
+          <div class="msrp">Starting at $31,845 MSRP</div>
+          <div class="special-deal">
+            <span class="deal-tag hot">$3,500 Cash Back</span>
+            <span class="deal-tag">4.9% APR / 60 mo</span>
+          </div>
+          <div class="special-deal">
+            <span class="deal-tag">Lease from $399/mo</span>
+          </div>
+          <div class="expires">⏰ Offer expires April 30, 2026</div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center" style="margin-top: 40px;">
+      <a href="#contact" class="btn btn-blue">📞 Ask Me About These Deals</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHY BUY FROM ME ========== -->
+<section id="why-me" class="why-section">
+  <div class="container">
+    <div class="text-center">
+      <h2 class="section-title text-blue">Why Buy From Benjamin?</h2>
+      <p class="section-subtitle">Buying a vehicle should be exciting, not exhausting. Here's what sets my approach apart.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🤝</div>
+        <h3>No-Pressure Experience</h3>
+        <p>I listen first and recommend second. You'll never feel pushed into a decision. My goal is the right vehicle at the right price for your life.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💰</div>
+        <h3>Transparent Pricing</h3>
+        <p>No hidden fees, no surprises. I walk you through every number so you understand exactly what you're paying and why. Upfront and honest, every time.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🚗</div>
+        <h3>Deep Ford Knowledge</h3>
+        <p>As a Ford-certified specialist, I know every model, trim, and feature inside out. I'll match you with the perfect vehicle down to the last detail.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📱</div>
+        <h3>Always Accessible</h3>
+        <p>Text, call, or email — I respond fast. Whether you have a quick question or need full guidance, I'm just a message away, even after the sale.</p>
+      </div>
+    </div>
+
+    <!-- Testimonial -->
+    <div class="testimonial-card">
+      <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+      <p class="testimonial-quote">"Benjamin made buying my F-150 an incredible experience. He was upfront about everything, found me the best deal, and even followed up weeks later to make sure I was happy. This is how car buying should be!"</p>
+      <p class="testimonial-author">— Satisfied Customer, Morristown NJ</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA BANNER ========== -->
+<section class="cta-banner">
+  <div class="container">
+    <div class="cta-text">
+      <h2>Ready to Find Your<br>Perfect Ford?</h2>
+      <p>Let's make it happen — schedule a test drive or get a trade-in estimate today.</p>
+    </div>
+    <div class="cta-buttons">
+      <a href="#contact" class="btn btn-primary">📅 Schedule Test Drive</a>
+      <a href="#trade" class="btn btn-gold">💰 Value Your Trade</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FORD MODEL GALLERY ========== -->
+<section id="inventory" class="gallery">
+  <div class="container">
+    <div class="text-center">
+      <h2 class="section-title text-blue">2026 Ford Model Gallery</h2>
+      <p class="section-subtitle">Explore the complete Ford lineup. Click any model to learn more, or contact me for current inventory and pricing.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-card">
+        <div class="gallery-card-img">
+          <span class="type-badge">Truck</span>
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/f-150/2026/jellybeans/26_frd_f150_plt_scc5_4x4_stwh_dr78.png" alt="Ford F-150" style="width:90%;max-height:120px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.2));">
+        </div>
+        <div class="gallery-card-info">
+          <h4>F-150</h4>
+          <div class="price">From $39,330 <span>MSRP</span></div>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-card-img">
+          <span class="type-badge">SUV</span>
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/explorer/2026/jellybeans/26_frd_expl_st_4x4_stwh_dr78.png" alt="Ford Explorer" style="width:90%;max-height:120px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.2));">
+        </div>
+        <div class="gallery-card-info">
+          <h4>Explorer</h4>
+          <div class="price">From $38,465 <span>MSRP</span></div>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-card-img">
+          <span class="type-badge">SUV</span>
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/escape/2026/jellybeans/26_frd_esc_stlne_4x2_stwh_dr78.png" alt="Ford Escape" style="width:90%;max-height:120px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.2));">
+        </div>
+        <div class="gallery-card-info">
+          <h4>Escape</h4>
+          <div class="price">From $30,350 <span>MSRP</span></div>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-card-img">
+          <span class="type-badge">Truck</span>
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/maverick/2026/jellybeans/26_frd_mav_lrt_4x4_stwh_dr78.png" alt="Ford Maverick" style="width:90%;max-height:120px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.2));">
+        </div>
+        <div class="gallery-card-info">
+          <h4>Maverick</h4>
+          <div class="price">From $28,145 <span>MSRP</span></div>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-card-img" style="background: linear-gradient(135deg, #d4d9e1, #b0b8c4);">
+          <span class="type-badge">SUV</span>
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/bronco/2026/jellybeans/26_frd_bro_ob_2dr_4x4_stwh_dr78.png" alt="Ford Bronco" style="width:90%;max-height:120px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.2));">
+        </div>
+        <div class="gallery-card-info">
+          <h4>Bronco</h4>
+          <div class="price">From $40,495 <span>MSRP</span></div>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-card-img">
+          <span class="type-badge">SUV</span>
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/bronco-sport/2025/jellybeans/25_frd_brsp_ob_4x4_stwh_dr78.png" alt="Ford Bronco Sport" style="width:90%;max-height:120px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.2));">
+        </div>
+        <div class="gallery-card-info">
+          <h4>Bronco Sport</h4>
+          <div class="price">From $31,845 <span>MSRP</span></div>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-card-img" style="background: linear-gradient(135deg, #d4d9e1, #b0b8c4);">
+          <span class="type-badge">Car</span>
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/mustang/2026/jellybeans/26_frd_mst_gt_a10_rwd_stwh_dr78.png" alt="Ford Mustang" style="width:90%;max-height:120px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.2));">
+        </div>
+        <div class="gallery-card-info">
+          <h4>Mustang</h4>
+          <div class="price">From $32,640 <span>MSRP</span></div>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-card-img">
+          <span class="type-badge">Electric</span>
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/mustang-mach-e/2025/jellybeans/25_frd_mce_prem_sr_rwd_stwh_dr78.png" alt="Ford Mustang Mach-E" style="width:90%;max-height:120px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.2));">
+        </div>
+        <div class="gallery-card-info">
+          <h4>Mustang Mach-E</h4>
+          <div class="price">From $37,795 <span>MSRP</span></div>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-card-img" style="background: linear-gradient(135deg, #d4d9e1, #b0b8c4);">
+          <span class="type-badge">Truck</span>
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/ranger/2025/jellybeans/25_frd_rgr_lrt_scc5_4x4_stwh_dr78.png" alt="Ford Ranger" style="width:90%;max-height:120px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.2));">
+        </div>
+        <div class="gallery-card-info">
+          <h4>Ranger</h4>
+          <div class="price">From $33,350 <span>MSRP</span></div>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-card-img">
+          <span class="type-badge">SUV</span>
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/expedition/2025/jellybeans/25_frd_exp_xlt_4x2_stwh_dr78.png" alt="Ford Expedition" style="width:90%;max-height:120px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.2));">
+        </div>
+        <div class="gallery-card-info">
+          <h4>Expedition</h4>
+          <div class="price">From $62,700 <span>MSRP</span></div>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-card-img" style="background: linear-gradient(135deg, #d4d9e1, #b0b8c4);">
+          <span class="type-badge">Truck</span>
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/super-duty/2026/jellybeans/26_frd_sd_f250_xlt_scc5_4x4_stwh_dr78.png" alt="Ford Super Duty" style="width:90%;max-height:120px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.2));">
+        </div>
+        <div class="gallery-card-info">
+          <h4>Super Duty</h4>
+          <div class="price">From $45,975 <span>MSRP</span></div>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-card-img">
+          <span class="type-badge">Electric</span>
+          <img src="https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/f-150-lightning/2025/jellybeans/25_frd_f150l_flt_scc5_4x4_stwh_dr78.png" alt="Ford F-150 Lightning" style="width:90%;max-height:120px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.2));">
+        </div>
+        <div class="gallery-card-info">
+          <h4>F-150 Lightning</h4>
+          <div class="price">From $54,780 <span>MSRP</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TRADE-IN & FINANCE ========== -->
+<section id="trade" class="services-section">
+  <div class="container">
+    <div class="text-center">
+      <h2 class="section-title text-blue">Get More for Your Trade & Finance Smart</h2>
+      <p class="section-subtitle">Two powerful ways I help you save. Get top dollar for your current vehicle and financing that fits your budget.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card trade-in">
+        <div class="service-icon">💰</div>
+        <h3>Value Your Trade</h3>
+        <p>Get a competitive offer for your current vehicle in minutes. I'll work to get you top dollar so you can put more toward your new Ford.</p>
+        <a href="#contact" class="btn btn-primary btn-sm">Get Your Estimate →</a>
+      </div>
+      <div class="service-card finance">
+        <div class="service-icon">📊</div>
+        <h3>Easy Financing</h3>
+        <p>With access to Ford Credit and multiple lenders, I'll find the rate and terms that work for your budget. Apply online or in-store — it's fast and easy.</p>
+        <a href="#contact" class="btn btn-gold btn-sm">Explore Options →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT SECTION ========== -->
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="text-center">
+      <h2 class="section-title text-blue">Let's Connect</h2>
+      <p class="section-subtitle">Ready to start your Ford journey? Reach out anytime — I'm here for you.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-icon">📞</div>
+        <h4>Call or Text</h4>
+        <p><a href="tel:9734493571">(973) 449-3571</a></p>
+        <p style="margin-top: 8px; font-size: 0.85rem;">I respond to texts quickly!</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">📍</div>
+        <h4>Visit the Showroom</h4>
+        <p>Nielsen Ford of Morristown<br>170 Ridgedale Avenue<br>Morristown, NJ 07960</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">⏰</div>
+        <h4>Sales Hours</h4>
+        <p>Mon – Thu: 9 AM – 8 PM<br>Friday: 9 AM – 7 PM<br>Saturday: 9 AM – 6 PM<br>Sunday: Closed</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">🌐</div>
+        <h4>Online</h4>
+        <p>Browse inventory at<br><a href="https://www.nielsenfordmorristown.com" target="_blank">NielsenFordMorristown.com</a></p>
+      </div>
+    </div>
+    <div class="text-center" style="margin-top: 48px;">
+      <a href="tel:9734493571" class="btn btn-blue" style="margin-right: 12px;">📞 Call Now</a>
+      <a href="https://www.nielsenfordmorristown.com" target="_blank" class="btn btn-gold">🌐 Browse Inventory</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-name">Benjamin Rosario Jr</div>
+        <div class="footer-role">Ford Sales Specialist | Nielsen Ford of Morristown</div>
+      </div>
+      <div class="footer-links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#specials">April Specials</a></li>
+          <li><a href="#inventory">Model Gallery</a></li>
+          <li><a href="#why-me">Why Buy From Me</a></li>
+          <li><a href="#trade">Value Your Trade</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links footer-hours">
+        <h5>Showroom Hours</h5>
+        <table>
+          <tr><td>Mon – Thu</td><td>9:00 AM – 8:00 PM</td></tr>
+          <tr><td>Friday</td><td>9:00 AM – 7:00 PM</td></tr>
+          <tr><td>Saturday</td><td>9:00 AM – 6:00 PM</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Benjamin Rosario Jr | Nielsen Ford of Morristown | All Rights Reserved</span>
+      <span class="footer-ford-logo">FORD</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
